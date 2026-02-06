@@ -1,0 +1,1070 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Full Stack Developer Roadmap</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .fade-in {
+            animation: fadeIn 0.6s ease-out;
+        }
+        .gradient-border {
+            background: linear-gradient(white, white) padding-box,
+                        linear-gradient(135deg, #667eea 0%, #764ba2 100%) border-box;
+            border: 3px solid transparent;
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-slate-50 via-blue-50 to-purple-50 min-h-screen">
+    
+    <!-- Header -->
+    <header class="bg-gradient-to-r from-blue-600 via-purple-600 to-pink-600 text-white py-12 shadow-2xl">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h1 class="text-5xl font-bold text-center mb-4 drop-shadow-lg">🚀 Full Stack Developer Roadmap</h1>
+            <p class="text-center text-xl opacity-90">Master the Complete Web Development Journey</p>
+        </div>
+    </header>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        
+        <!-- Frontend Section -->
+        <section class="mb-16 fade-in">
+            <h2 class="text-4xl font-bold text-gray-800 mb-8 border-l-8 border-blue-500 pl-4">Frontend Technologies</h2>
+            
+            <!-- HTML Card -->
+            <div class="mb-8 bg-white rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 overflow-hidden">
+                <div class="bg-gradient-to-r from-orange-500 to-red-500 px-8 py-6">
+                    <h3 class="text-3xl font-bold text-white flex items-center">
+                        🔹 1. HTML - Foundation & UI Structure
+                    </h3>
+                </div>
+                <div class="p-8">
+                    <!-- Basics -->
+                    <div class="mb-6">
+                        <h4 class="text-xl font-semibold text-gray-800 mb-4 border-b-2 border-orange-300 pb-2">Basics</h4>
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+                            <span class="px-4 py-2 bg-orange-50 text-orange-700 rounded-lg border border-orange-200 hover:bg-orange-100 transition">What is HTML & Why</span>
+                            <span class="px-4 py-2 bg-orange-50 text-orange-700 rounded-lg border border-orange-200 hover:bg-orange-100 transition">HTML Document Structure</span>
+                            <span class="px-4 py-2 bg-orange-50 text-orange-700 rounded-lg border border-orange-200 hover:bg-orange-100 transition">Tags vs Elements</span>
+                            <span class="px-4 py-2 bg-orange-50 text-orange-700 rounded-lg border border-orange-200 hover:bg-orange-100 transition">Attributes</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Core Tags -->
+                    <div class="mb-6">
+                        <h4 class="text-xl font-semibold text-gray-800 mb-4 border-b-2 border-orange-300 pb-2">Core Tags</h4>
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+                            <span class="px-4 py-2 bg-orange-50 text-orange-700 rounded-lg border border-orange-200 hover:bg-orange-100 transition">Headings, Paragraphs</span>
+                            <span class="px-4 py-2 bg-orange-50 text-orange-700 rounded-lg border border-orange-200 hover:bg-orange-100 transition">Anchor (&lt;a&gt;)</span>
+                            <span class="px-4 py-2 bg-orange-50 text-orange-700 rounded-lg border border-orange-200 hover:bg-orange-100 transition">Images (&lt;img&gt;)</span>
+                            <span class="px-4 py-2 bg-orange-50 text-orange-700 rounded-lg border border-orange-200 hover:bg-orange-100 transition">Lists (ul, ol, li)</span>
+                            <span class="px-4 py-2 bg-orange-50 text-orange-700 rounded-lg border border-orange-200 hover:bg-orange-100 transition">Tables</span>
+                            <span class="px-4 py-2 bg-orange-50 text-orange-700 rounded-lg border border-orange-200 hover:bg-orange-100 transition">Forms</span>
+                            <span class="px-4 py-2 bg-orange-50 text-orange-700 rounded-lg border border-orange-200 hover:bg-orange-100 transition">Input types</span>
+                        </div>
+                    </div>
+
+                    <!-- Semantic HTML -->
+                    <div class="mb-6">
+                        <h4 class="text-xl font-semibold text-gray-800 mb-4 border-b-2 border-orange-300 pb-2">Semantic HTML</h4>
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+                            <span class="px-4 py-2 bg-orange-50 text-orange-700 rounded-lg border border-orange-200 hover:bg-orange-100 transition">header, footer</span>
+                            <span class="px-4 py-2 bg-orange-50 text-orange-700 rounded-lg border border-orange-200 hover:bg-orange-100 transition">nav, section, article</span>
+                            <span class="px-4 py-2 bg-orange-50 text-orange-700 rounded-lg border border-orange-200 hover:bg-orange-100 transition">main, aside</span>
+                        </div>
+                    </div>
+
+                    <!-- Forms Deep -->
+                    <div>
+                        <h4 class="text-xl font-semibold text-gray-800 mb-4 border-b-2 border-orange-300 pb-2">Forms Deep Dive</h4>
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+                            <span class="px-4 py-2 bg-orange-50 text-orange-700 rounded-lg border border-orange-200 hover:bg-orange-100 transition">Form validation</span>
+                            <span class="px-4 py-2 bg-orange-50 text-orange-700 rounded-lg border border-orange-200 hover:bg-orange-100 transition">name, value</span>
+                            <span class="px-4 py-2 bg-orange-50 text-orange-700 rounded-lg border border-orange-200 hover:bg-orange-100 transition">GET vs POST</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CSS Card -->
+            <div class="mb-8 bg-white rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 overflow-hidden">
+                <div class="bg-gradient-to-r from-blue-500 to-cyan-500 px-8 py-6">
+                    <h3 class="text-3xl font-bold text-white flex items-center">
+                        🔹 2. CSS - Styling & Layout
+                    </h3>
+                </div>
+                <div class="p-8">
+                    <!-- Basics -->
+                    <div class="mb-6">
+                        <h4 class="text-xl font-semibold text-gray-800 mb-4 border-b-2 border-blue-300 pb-2">Basics</h4>
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+                            <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-lg border border-blue-200 hover:bg-blue-100 transition">CSS Syntax</span>
+                            <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-lg border border-blue-200 hover:bg-blue-100 transition">Inline vs Internal vs External</span>
+                            <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-lg border border-blue-200 hover:bg-blue-100 transition">Selectors</span>
+                            <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-lg border border-blue-200 hover:bg-blue-100 transition">Colors, Units</span>
+                        </div>
+                    </div>
+
+                    <!-- Box Model -->
+                    <div class="mb-6">
+                        <h4 class="text-xl font-semibold text-gray-800 mb-4 border-b-2 border-blue-300 pb-2">Box Model</h4>
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+                            <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-lg border border-blue-200 hover:bg-blue-100 transition">margin, border, padding</span>
+                            <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-lg border border-blue-200 hover:bg-blue-100 transition">width & height</span>
+                            <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-lg border border-blue-200 hover:bg-blue-100 transition">box-sizing</span>
+                        </div>
+                    </div>
+
+                    <!-- Layout -->
+                    <div class="mb-6">
+                        <h4 class="text-xl font-semibold text-gray-800 mb-4 border-b-2 border-blue-300 pb-2">Layout</h4>
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+                            <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-lg border border-blue-200 hover:bg-blue-100 transition">Display</span>
+                            <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-lg border border-blue-200 hover:bg-blue-100 transition">Position</span>
+                            <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-lg border border-blue-200 hover:bg-blue-100 transition">Float & clear</span>
+                        </div>
+                    </div>
+
+                    <!-- Flexbox -->
+                    <div class="mb-6">
+                        <h4 class="text-xl font-semibold text-gray-800 mb-4 border-b-2 border-blue-300 pb-2">Flexbox</h4>
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+                            <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-lg border border-blue-200 hover:bg-blue-100 transition">flex container</span>
+                            <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-lg border border-blue-200 hover:bg-blue-100 transition">justify-content</span>
+                            <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-lg border border-blue-200 hover:bg-blue-100 transition">align-items</span>
+                            <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-lg border border-blue-200 hover:bg-blue-100 transition">flex-direction</span>
+                            <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-lg border border-blue-200 hover:bg-blue-100 transition">gap</span>
+                        </div>
+                    </div>
+
+                    <!-- Grid -->
+                    <div class="mb-6">
+                        <h4 class="text-xl font-semibold text-gray-800 mb-4 border-b-2 border-blue-300 pb-2">Grid</h4>
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+                            <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-lg border border-blue-200 hover:bg-blue-100 transition">grid-template-columns</span>
+                            <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-lg border border-blue-200 hover:bg-blue-100 transition">rows</span>
+                            <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-lg border border-blue-200 hover:bg-blue-100 transition">gap</span>
+                            <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-lg border border-blue-200 hover:bg-blue-100 transition">responsive grids</span>
+                        </div>
+                    </div>
+
+                    <!-- Responsive Design -->
+                    <div>
+                        <h4 class="text-xl font-semibold text-gray-800 mb-4 border-b-2 border-blue-300 pb-2">Responsive Design</h4>
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+                            <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-lg border border-blue-200 hover:bg-blue-100 transition">Media Queries</span>
+                            <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-lg border border-blue-200 hover:bg-blue-100 transition">Mobile-first approach</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- JavaScript Card -->
+            <div class="mb-8 bg-white rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 overflow-hidden">
+                <div class="bg-gradient-to-r from-yellow-500 to-amber-500 px-8 py-6">
+                    <h3 class="text-3xl font-bold text-white flex items-center">
+                        🔹 3. JavaScript - Core Language ⚡ MOST IMPORTANT
+                    </h3>
+                </div>
+                <div class="p-8">
+                    <!-- Basics -->
+                    <div class="mb-6">
+                        <h4 class="text-xl font-semibold text-gray-800 mb-4 border-b-2 border-yellow-300 pb-2">3.1 Basics</h4>
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+                            <span class="px-4 py-2 bg-yellow-50 text-yellow-800 rounded-lg border border-yellow-200 hover:bg-yellow-100 transition">What is JavaScript</span>
+                            <span class="px-4 py-2 bg-yellow-50 text-yellow-800 rounded-lg border border-yellow-200 hover:bg-yellow-100 transition">Script loading</span>
+                            <span class="px-4 py-2 bg-yellow-50 text-yellow-800 rounded-lg border border-yellow-200 hover:bg-yellow-100 transition">Variables (var, let, const)</span>
+                            <span class="px-4 py-2 bg-yellow-50 text-yellow-800 rounded-lg border border-yellow-200 hover:bg-yellow-100 transition">Data Types</span>
+                            <span class="px-4 py-2 bg-yellow-50 text-yellow-800 rounded-lg border border-yellow-200 hover:bg-yellow-100 transition">typeof</span>
+                        </div>
+                    </div>
+
+                    <!-- Operators & Control Flow -->
+                    <div class="mb-6">
+                        <h4 class="text-xl font-semibold text-gray-800 mb-4 border-b-2 border-yellow-300 pb-2">3.2 Operators & Control Flow</h4>
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+                            <span class="px-4 py-2 bg-yellow-50 text-yellow-800 rounded-lg border border-yellow-200 hover:bg-yellow-100 transition">Arithmetic, Comparison</span>
+                            <span class="px-4 py-2 bg-yellow-50 text-yellow-800 rounded-lg border border-yellow-200 hover:bg-yellow-100 transition">if / else</span>
+                            <span class="px-4 py-2 bg-yellow-50 text-yellow-800 rounded-lg border border-yellow-200 hover:bg-yellow-100 transition">switch</span>
+                            <span class="px-4 py-2 bg-yellow-50 text-yellow-800 rounded-lg border border-yellow-200 hover:bg-yellow-100 transition">for, while loops</span>
+                            <span class="px-4 py-2 bg-yellow-50 text-yellow-800 rounded-lg border border-yellow-200 hover:bg-yellow-100 transition">break, continue</span>
+                        </div>
+                    </div>
+
+                    <!-- Functions -->
+                    <div class="mb-6">
+                        <h4 class="text-xl font-semibold text-gray-800 mb-4 border-b-2 border-yellow-300 pb-2">3.3 Functions</h4>
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+                            <span class="px-4 py-2 bg-yellow-50 text-yellow-800 rounded-lg border border-yellow-200 hover:bg-yellow-100 transition">Function declaration</span>
+                            <span class="px-4 py-2 bg-yellow-50 text-yellow-800 rounded-lg border border-yellow-200 hover:bg-yellow-100 transition">Function expression</span>
+                            <span class="px-4 py-2 bg-yellow-50 text-yellow-800 rounded-lg border border-yellow-200 hover:bg-yellow-100 transition">Arrow function</span>
+                            <span class="px-4 py-2 bg-yellow-50 text-yellow-800 rounded-lg border border-yellow-200 hover:bg-yellow-100 transition">Parameters & Arguments</span>
+                            <span class="px-4 py-2 bg-yellow-50 text-yellow-800 rounded-lg border border-yellow-200 hover:bg-yellow-100 transition">Return</span>
+                            <span class="px-4 py-2 bg-yellow-50 text-yellow-800 rounded-lg border border-yellow-200 hover:bg-yellow-100 transition">Default parameters</span>
+                            <span class="px-4 py-2 bg-yellow-50 text-yellow-800 rounded-lg border border-yellow-200 hover:bg-yellow-100 transition">Rest parameters</span>
+                        </div>
+                    </div>
+
+                    <!-- Arrays -->
+                    <div class="mb-6">
+                        <h4 class="text-xl font-semibold text-gray-800 mb-4 border-b-2 border-yellow-300 pb-2">3.4 Arrays</h4>
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+                            <span class="px-4 py-2 bg-yellow-50 text-yellow-800 rounded-lg border border-yellow-200 hover:bg-yellow-100 transition">Array basics</span>
+                            <span class="px-4 py-2 bg-yellow-50 text-yellow-800 rounded-lg border border-yellow-200 hover:bg-yellow-100 transition">push, pop, shift, unshift</span>
+                            <span class="px-4 py-2 bg-yellow-50 text-yellow-800 rounded-lg border border-yellow-200 hover:bg-yellow-100 transition">map, filter, reduce</span>
+                            <span class="px-4 py-2 bg-yellow-50 text-yellow-800 rounded-lg border border-yellow-200 hover:bg-yellow-100 transition">forEach</span>
+                            <span class="px-4 py-2 bg-yellow-50 text-yellow-800 rounded-lg border border-yellow-200 hover:bg-yellow-100 transition">sort</span>
+                            <span class="px-4 py-2 bg-yellow-50 text-yellow-800 rounded-lg border border-yellow-200 hover:bg-yellow-100 transition">spread operator</span>
+                        </div>
+                    </div>
+
+                    <!-- Objects -->
+                    <div>
+                        <h4 class="text-xl font-semibold text-gray-800 mb-4 border-b-2 border-yellow-300 pb-2">3.5 Objects</h4>
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+                            <span class="px-4 py-2 bg-yellow-50 text-yellow-800 rounded-lg border border-yellow-200 hover:bg-yellow-100 transition">Object creation</span>
+                            <span class="px-4 py-2 bg-yellow-50 text-yellow-800 rounded-lg border border-yellow-200 hover:bg-yellow-100 transition">Key-value pairs</span>
+                            <span class="px-4 py-2 bg-yellow-50 text-yellow-800 rounded-lg border border-yellow-200 hover:bg-yellow-100 transition">Dot vs Bracket notation</span>
+                            <span class="px-4 py-2 bg-yellow-50 text-yellow-800 rounded-lg border border-yellow-200 hover:bg-yellow-100 transition">Object methods</span>
+                            <span class="px-4 py-2 bg-yellow-50 text-yellow-800 rounded-lg border border-yellow-200 hover:bg-yellow-100 transition">this</span>
+                            <span class="px-4 py-2 bg-yellow-50 text-yellow-800 rounded-lg border border-yellow-200 hover:bg-yellow-100 transition">Destructuring</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- DOM Card -->
+            <div class="mb-8 bg-white rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 overflow-hidden">
+                <div class="bg-gradient-to-r from-green-500 to-emerald-500 px-8 py-6">
+                    <h3 class="text-3xl font-bold text-white">
+                        🔹 4. DOM - Browser Interaction
+                    </h3>
+                </div>
+                <div class="p-8">
+                    <div class="mb-6">
+                        <h4 class="text-xl font-semibold text-gray-800 mb-4 border-b-2 border-green-300 pb-2">Basics & Selection</h4>
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+                            <span class="px-4 py-2 bg-green-50 text-green-700 rounded-lg border border-green-200 hover:bg-green-100 transition">What is DOM</span>
+                            <span class="px-4 py-2 bg-green-50 text-green-700 rounded-lg border border-green-200 hover:bg-green-100 transition">DOM Tree</span>
+                            <span class="px-4 py-2 bg-green-50 text-green-700 rounded-lg border border-green-200 hover:bg-green-100 transition">getElementById</span>
+                            <span class="px-4 py-2 bg-green-50 text-green-700 rounded-lg border border-green-200 hover:bg-green-100 transition">querySelector</span>
+                            <span class="px-4 py-2 bg-green-50 text-green-700 rounded-lg border border-green-200 hover:bg-green-100 transition">querySelectorAll</span>
+                        </div>
+                    </div>
+
+                    <div class="mb-6">
+                        <h4 class="text-xl font-semibold text-gray-800 mb-4 border-b-2 border-green-300 pb-2">Manipulation</h4>
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+                            <span class="px-4 py-2 bg-green-50 text-green-700 rounded-lg border border-green-200 hover:bg-green-100 transition">innerText vs innerHTML</span>
+                            <span class="px-4 py-2 bg-green-50 text-green-700 rounded-lg border border-green-200 hover:bg-green-100 transition">style changes</span>
+                            <span class="px-4 py-2 bg-green-50 text-green-700 rounded-lg border border-green-200 hover:bg-green-100 transition">classList</span>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h4 class="text-xl font-semibold text-gray-800 mb-4 border-b-2 border-green-300 pb-2">Events</h4>
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+                            <span class="px-4 py-2 bg-green-50 text-green-700 rounded-lg border border-green-200 hover:bg-green-100 transition">onclick</span>
+                            <span class="px-4 py-2 bg-green-50 text-green-700 rounded-lg border border-green-200 hover:bg-green-100 transition">addEventListener</span>
+                            <span class="px-4 py-2 bg-green-50 text-green-700 rounded-lg border border-green-200 hover:bg-green-100 transition">Event object</span>
+                            <span class="px-4 py-2 bg-green-50 text-green-700 rounded-lg border border-green-200 hover:bg-green-100 transition">Event bubbling</span>
+                            <span class="px-4 py-2 bg-green-50 text-green-700 rounded-lg border border-green-200 hover:bg-green-100 transition">preventDefault</span>
+                            <span class="px-4 py-2 bg-green-50 text-green-700 rounded-lg border border-green-200 hover:bg-green-100 transition">stopPropagation</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Advanced JavaScript Card -->
+            <div class="mb-8 bg-white rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 overflow-hidden">
+                <div class="bg-gradient-to-r from-red-500 to-pink-500 px-8 py-6">
+                    <h3 class="text-3xl font-bold text-white">
+                        🔹 5. Advanced JavaScript ⭐ Interview Critical
+                    </h3>
+                </div>
+                <div class="p-8">
+                    <div class="mb-6">
+                        <h4 class="text-xl font-semibold text-gray-800 mb-4 border-b-2 border-red-300 pb-2">Execution</h4>
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+                            <span class="px-4 py-2 bg-red-50 text-red-700 rounded-lg border border-red-200 hover:bg-red-100 transition">Call Stack</span>
+                            <span class="px-4 py-2 bg-red-50 text-red-700 rounded-lg border border-red-200 hover:bg-red-100 transition">Heap</span>
+                            <span class="px-4 py-2 bg-red-50 text-red-700 rounded-lg border border-red-200 hover:bg-red-100 transition">Execution Context</span>
+                        </div>
+                    </div>
+
+                    <div class="mb-6">
+                        <h4 class="text-xl font-semibold text-gray-800 mb-4 border-b-2 border-red-300 pb-2">Async JavaScript</h4>
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+                            <span class="px-4 py-2 bg-red-50 text-red-700 rounded-lg border border-red-200 hover:bg-red-100 transition">setTimeout</span>
+                            <span class="px-4 py-2 bg-red-50 text-red-700 rounded-lg border border-red-200 hover:bg-red-100 transition">setInterval</span>
+                            <span class="px-4 py-2 bg-red-50 text-red-700 rounded-lg border border-red-200 hover:bg-red-100 transition">Callbacks</span>
+                            <span class="px-4 py-2 bg-red-50 text-red-700 rounded-lg border border-red-200 hover:bg-red-100 transition">Callback Hell</span>
+                            <span class="px-4 py-2 bg-red-50 text-red-700 rounded-lg border border-red-200 hover:bg-red-100 transition">Promises</span>
+                            <span class="px-4 py-2 bg-red-50 text-red-700 rounded-lg border border-red-200 hover:bg-red-100 transition">then, catch, finally</span>
+                            <span class="px-4 py-2 bg-red-50 text-red-700 rounded-lg border border-red-200 hover:bg-red-100 transition">Async / Await</span>
+                            <span class="px-4 py-2 bg-red-50 text-red-700 rounded-lg border border-red-200 hover:bg-red-100 transition">try / catch</span>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h4 class="text-xl font-semibold text-gray-800 mb-4 border-b-2 border-red-300 pb-2">Event Loop</h4>
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+                            <span class="px-4 py-2 bg-red-50 text-red-700 rounded-lg border border-red-200 hover:bg-red-100 transition">Microtask queue</span>
+                            <span class="px-4 py-2 bg-red-50 text-red-700 rounded-lg border border-red-200 hover:bg-red-100 transition">Macrotask queue</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Backend Section -->
+        <section class="mb-16 fade-in">
+            <h2 class="text-4xl font-bold text-gray-800 mb-8 border-l-8 border-purple-500 pl-4">Backend Technologies</h2>
+
+            <!-- Node.js Card -->
+            <div class="mb-8 bg-white rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 overflow-hidden">
+                <div class="bg-gradient-to-r from-green-600 to-teal-600 px-8 py-6">
+                    <h3 class="text-3xl font-bold text-white">
+                        🔹 8. Node.js - Backend Foundation
+                    </h3>
+                </div>
+                <div class="p-8">
+                    <div class="mb-6">
+                        <h4 class="text-xl font-semibold text-gray-800 mb-4 border-b-2 border-green-300 pb-2">Basics</h4>
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+                            <span class="px-4 py-2 bg-green-50 text-green-700 rounded-lg border border-green-200 hover:bg-green-100 transition">What is Node.js</span>
+                            <span class="px-4 py-2 bg-green-50 text-green-700 rounded-lg border border-green-200 hover:bg-green-100 transition">Non-blocking I/O</span>
+                            <span class="px-4 py-2 bg-green-50 text-green-700 rounded-lg border border-green-200 hover:bg-green-100 transition">npm</span>
+                            <span class="px-4 py-2 bg-green-50 text-green-700 rounded-lg border border-green-200 hover:bg-green-100 transition">package.json</span>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h4 class="text-xl font-semibold text-gray-800 mb-4 border-b-2 border-green-300 pb-2">Core Modules</h4>
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+                            <span class="px-4 py-2 bg-green-50 text-green-700 rounded-lg border border-green-200 hover:bg-green-100 transition">fs</span>
+                            <span class="px-4 py-2 bg-green-50 text-green-700 rounded-lg border border-green-200 hover:bg-green-100 transition">path</span>
+                            <span class="px-4 py-2 bg-green-50 text-green-700 rounded-lg border border-green-200 hover:bg-green-100 transition">os</span>
+                            <span class="px-4 py-2 bg-green-50 text-green-700 rounded-lg border border-green-200 hover:bg-green-100 transition">http</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Express.js Card -->
+            <div class="mb-8 bg-white rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 overflow-hidden">
+                <div class="bg-gradient-to-r from-gray-700 to-gray-900 px-8 py-6">
+                    <h3 class="text-3xl font-bold text-white">
+                        🔹 9. Express.js - Backend Framework
+                    </h3>
+                </div>
+                <div class="p-8">
+                    <div class="mb-6">
+                        <h4 class="text-xl font-semibold text-gray-800 mb-4 border-b-2 border-gray-300 pb-2">Basics & Routing</h4>
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+                            <span class="px-4 py-2 bg-gray-50 text-gray-700 rounded-lg border border-gray-200 hover:bg-gray-100 transition">What is Express</span>
+                            <span class="px-4 py-2 bg-gray-50 text-gray-700 rounded-lg border border-gray-200 hover:bg-gray-100 transition">Server creation</span>
+                            <span class="px-4 py-2 bg-gray-50 text-gray-700 rounded-lg border border-gray-200 hover:bg-gray-100 transition">Routing</span>
+                            <span class="px-4 py-2 bg-gray-50 text-gray-700 rounded-lg border border-gray-200 hover:bg-gray-100 transition">req.params</span>
+                            <span class="px-4 py-2 bg-gray-50 text-gray-700 rounded-lg border border-gray-200 hover:bg-gray-100 transition">req.query</span>
+                            <span class="px-4 py-2 bg-gray-50 text-gray-700 rounded-lg border border-gray-200 hover:bg-gray-100 transition">req.body</span>
+                        </div>
+                    </div>
+
+                    <div class="mb-6">
+                        <h4 class="text-xl font-semibold text-gray-800 mb-4 border-b-2 border-gray-300 pb-2">Middleware</h4>
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+                            <span class="px-4 py-2 bg-gray-50 text-gray-700 rounded-lg border border-gray-200 hover:bg-gray-100 transition">What is middleware</span>
+                            <span class="px-4 py-2 bg-gray-50 text-gray-700 rounded-lg border border-gray-200 hover:bg-gray-100 transition">app.use</span>
+                            <span class="px-4 py-2 bg-gray-50 text-gray-700 rounded-lg border border-gray-200 hover:bg-gray-100 transition">Custom middleware</span>
+                        </div>
+                    </div>
+
+                    <div class="mb-6">
+                        <h4 class="text-xl font-semibold text-gray-800 mb-4 border-b-2 border-gray-300 pb-2">CRUD APIs</h4>
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+                            <span class="px-4 py-2 bg-gray-50 text-gray-700 rounded-lg border border-gray-200 hover:bg-gray-100 transition">Create (POST)</span>
+                            <span class="px-4 py-2 bg-gray-50 text-gray-700 rounded-lg border border-gray-200 hover:bg-gray-100 transition">Read (GET)</span>
+                            <span class="px-4 py-2 bg-gray-50 text-gray-700 rounded-lg border border-gray-200 hover:bg-gray-100 transition">Update (PUT/PATCH)</span>
+                            <span class="px-4 py-2 bg-gray-50 text-gray-700 rounded-lg border border-gray-200 hover:bg-gray-100 transition">Delete (DELETE)</span>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h4 class="text-xl font-semibold text-gray-800 mb-4 border-b-2 border-gray-300 pb-2">Error Handling</h4>
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+                            <span class="px-4 py-2 bg-gray-50 text-gray-700 rounded-lg border border-gray-200 hover:bg-gray-100 transition">try / catch</span>
+                            <span class="px-4 py-2 bg-gray-50 text-gray-700 rounded-lg border border-gray-200 hover:bg-gray-100 transition">error middleware</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- MongoDB Card -->
+            <div class="mb-8 bg-white rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 overflow-hidden">
+                <div class="bg-gradient-to-r from-emerald-600 to-green-700 px-8 py-6">
+                    <h3 class="text-3xl font-bold text-white">
+                        🔹 10. MongoDB - Database
+                    </h3>
+                </div>
+                <div class="p-8">
+                    <div class="mb-6">
+                        <h4 class="text-xl font-semibold text-gray-800 mb-4 border-b-2 border-emerald-300 pb-2">Basics</h4>
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+                            <span class="px-4 py-2 bg-emerald-50 text-emerald-700 rounded-lg border border-emerald-200 hover:bg-emerald-100 transition">What is Database</span>
+                            <span class="px-4 py-2 bg-emerald-50 text-emerald-700 rounded-lg border border-emerald-200 hover:bg-emerald-100 transition">SQL vs NoSQL</span>
+                            <span class="px-4 py-2 bg-emerald-50 text-emerald-700 rounded-lg border border-emerald-200 hover:bg-emerald-100 transition">Why MongoDB</span>
+                            <span class="px-4 py-2 bg-emerald-50 text-emerald-700 rounded-lg border border-emerald-200 hover:bg-emerald-100 transition">When to use NoSQL</span>
+                        </div>
+                    </div>
+
+                    <div class="mb-6">
+                        <h4 class="text-xl font-semibold text-gray-800 mb-4 border-b-2 border-emerald-300 pb-2">Mongo Concepts</h4>
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+                            <span class="px-4 py-2 bg-emerald-50 text-emerald-700 rounded-lg border border-emerald-200 hover:bg-emerald-100 transition">Database</span>
+                            <span class="px-4 py-2 bg-emerald-50 text-emerald-700 rounded-lg border border-emerald-200 hover:bg-emerald-100 transition">Collection</span>
+                            <span class="px-4 py-2 bg-emerald-50 text-emerald-700 rounded-lg border border-emerald-200 hover:bg-emerald-100 transition">Document</span>
+                            <span class="px-4 py-2 bg-emerald-50 text-emerald-700 rounded-lg border border-emerald-200 hover:bg-emerald-100 transition">BSON</span>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h4 class="text-xl font-semibold text-gray-800 mb-4 border-b-2 border-emerald-300 pb-2">CRUD Operations</h4>
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+                            <span class="px-4 py-2 bg-emerald-50 text-emerald-700 rounded-lg border border-emerald-200 hover:bg-emerald-100 transition">insertOne / insertMany</span>
+                            <span class="px-4 py-2 bg-emerald-50 text-emerald-700 rounded-lg border border-emerald-200 hover:bg-emerald-100 transition">find / findOne</span>
+                            <span class="px-4 py-2 bg-emerald-50 text-emerald-700 rounded-lg border border-emerald-200 hover:bg-emerald-100 transition">updateOne</span>
+                            <span class="px-4 py-2 bg-emerald-50 text-emerald-700 rounded-lg border border-emerald-200 hover:bg-emerald-100 transition">deleteOne</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mongoose Card -->
+            <div class="mb-8 bg-white rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 overflow-hidden">
+                <div class="bg-gradient-to-r from-red-600 to-rose-600 px-8 py-6">
+                    <h3 class="text-3xl font-bold text-white">
+                        🔹 11. Mongoose - MongoDB + Node
+                    </h3>
+                </div>
+                <div class="p-8">
+                    <div class="mb-6">
+                        <h4 class="text-xl font-semibold text-gray-800 mb-4 border-b-2 border-red-300 pb-2">Basics</h4>
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+                            <span class="px-4 py-2 bg-red-50 text-red-700 rounded-lg border border-red-200 hover:bg-red-100 transition">What is Mongoose</span>
+                            <span class="px-4 py-2 bg-red-50 text-red-700 rounded-lg border border-red-200 hover:bg-red-100 transition">Connection setup</span>
+                            <span class="px-4 py-2 bg-red-50 text-red-700 rounded-lg border border-red-200 hover:bg-red-100 transition">Schema & Model</span>
+                        </div>
+                    </div>
+
+                    <div class="mb-6">
+                        <h4 class="text-xl font-semibold text-gray-800 mb-4 border-b-2 border-red-300 pb-2">Operations</h4>
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+                            <span class="px-4 py-2 bg-red-50 text-red-700 rounded-lg border border-red-200 hover:bg-red-100 transition">save</span>
+                            <span class="px-4 py-2 bg-red-50 text-red-700 rounded-lg border border-red-200 hover:bg-red-100 transition">find</span>
+                            <span class="px-4 py-2 bg-red-50 text-red-700 rounded-lg border border-red-200 hover:bg-red-100 transition">findById</span>
+                            <span class="px-4 py-2 bg-red-50 text-red-700 rounded-lg border border-red-200 hover:bg-red-100 transition">update</span>
+                            <span class="px-4 py-2 bg-red-50 text-red-700 rounded-lg border border-red-200 hover:bg-red-100 transition">delete</span>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h4 class="text-xl font-semibold text-gray-800 mb-4 border-b-2 border-red-300 pb-2">Validation</h4>
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+                            <span class="px-4 py-2 bg-red-50 text-red-700 rounded-lg border border-red-200 hover:bg-red-100 transition">required</span>
+                            <span class="px-4 py-2 bg-red-50 text-red-700 rounded-lg border border-red-200 hover:bg-red-100 transition">unique</span>
+                            <span class="px-4 py-2 bg-red-50 text-red-700 rounded-lg border border-red-200 hover:bg-red-100 transition">default</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SQL & MySQL Card -->
+            <div class="mb-8 bg-white rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 overflow-hidden">
+                <div class="bg-gradient-to-r from-blue-700 to-indigo-700 px-8 py-6">
+                    <h3 class="text-3xl font-bold text-white">
+                        🔹 12. SQL & MySQL - Relational Database
+                    </h3>
+                </div>
+                <div class="p-8">
+                    <!-- Basics -->
+                    <div class="mb-6">
+                        <h4 class="text-xl font-semibold text-gray-800 mb-4 border-b-2 border-blue-300 pb-2">SQL Basics</h4>
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+                            <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-lg border border-blue-200 hover:bg-blue-100 transition">What is SQL</span>
+                            <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-lg border border-blue-200 hover:bg-blue-100 transition">Relational Database</span>
+                            <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-lg border border-blue-200 hover:bg-blue-100 transition">Tables & Rows</span>
+                            <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-lg border border-blue-200 hover:bg-blue-100 transition">Primary Key</span>
+                            <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-lg border border-blue-200 hover:bg-blue-100 transition">Foreign Key</span>
+                            <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-lg border border-blue-200 hover:bg-blue-100 transition">Data Types</span>
+                        </div>
+                    </div>
+
+                    <!-- CRUD Operations -->
+                    <div class="mb-6">
+                        <h4 class="text-xl font-semibold text-gray-800 mb-4 border-b-2 border-blue-300 pb-2">CRUD Operations</h4>
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-3">
+                            <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-lg border border-blue-200 hover:bg-blue-100 transition">CREATE (INSERT)</span>
+                            <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-lg border border-blue-200 hover:bg-blue-100 transition">READ (SELECT)</span>
+                            <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-lg border border-blue-200 hover:bg-blue-100 transition">UPDATE</span>
+                            <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-lg border border-blue-200 hover:bg-blue-100 transition">DELETE</span>
+                        </div>
+                    </div>
+
+                    <!-- SELECT Queries -->
+                    <div class="mb-6">
+                        <h4 class="text-xl font-semibold text-gray-800 mb-4 border-b-2 border-blue-300 pb-2">SELECT Queries</h4>
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+                            <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-lg border border-blue-200 hover:bg-blue-100 transition">WHERE clause</span>
+                            <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-lg border border-blue-200 hover:bg-blue-100 transition">ORDER BY</span>
+                            <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-lg border border-blue-200 hover:bg-blue-100 transition">LIMIT</span>
+                            <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-lg border border-blue-200 hover:bg-blue-100 transition">LIKE</span>
+                            <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-lg border border-blue-200 hover:bg-blue-100 transition">IN</span>
+                            <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-lg border border-blue-200 hover:bg-blue-100 transition">BETWEEN</span>
+                        </div>
+                    </div>
+
+                    <!-- Joins & Relationships -->
+                    <div class="mb-6">
+                        <h4 class="text-xl font-semibold text-gray-800 mb-4 border-b-2 border-blue-300 pb-2">Joins & Relationships</h4>
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-3">
+                            <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-lg border border-blue-200 hover:bg-blue-100 transition">INNER JOIN</span>
+                            <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-lg border border-blue-200 hover:bg-blue-100 transition">LEFT JOIN</span>
+                            <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-lg border border-blue-200 hover:bg-blue-100 transition">RIGHT JOIN</span>
+                            <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-lg border border-blue-200 hover:bg-blue-100 transition">One-to-Many</span>
+                            <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-lg border border-blue-200 hover:bg-blue-100 transition">Many-to-Many</span>
+                        </div>
+                    </div>
+
+                    <!-- Aggregate Functions -->
+                    <div class="mb-6">
+                        <h4 class="text-xl font-semibold text-gray-800 mb-4 border-b-2 border-blue-300 pb-2">Aggregate Functions</h4>
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+                            <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-lg border border-blue-200 hover:bg-blue-100 transition">COUNT()</span>
+                            <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-lg border border-blue-200 hover:bg-blue-100 transition">SUM()</span>
+                            <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-lg border border-blue-200 hover:bg-blue-100 transition">AVG()</span>
+                            <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-lg border border-blue-200 hover:bg-blue-100 transition">MIN() / MAX()</span>
+                            <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-lg border border-blue-200 hover:bg-blue-100 transition">GROUP BY</span>
+                            <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-lg border border-blue-200 hover:bg-blue-100 transition">HAVING</span>
+                        </div>
+                    </div>
+
+                    <!-- Advanced Topics -->
+                    <div class="mb-6">
+                        <h4 class="text-xl font-semibold text-gray-800 mb-4 border-b-2 border-blue-300 pb-2">Advanced Topics</h4>
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+                            <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-lg border border-blue-200 hover:bg-blue-100 transition">Indexes</span>
+                            <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-lg border border-blue-200 hover:bg-blue-100 transition">Constraints</span>
+                            <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-lg border border-blue-200 hover:bg-blue-100 transition">Transactions</span>
+                            <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-lg border border-blue-200 hover:bg-blue-100 transition">ACID properties</span>
+                            <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-lg border border-blue-200 hover:bg-blue-100 transition">Normalization</span>
+                        </div>
+                    </div>
+
+                    <!-- MySQL with Node.js -->
+                    <div>
+                        <h4 class="text-xl font-semibold text-gray-800 mb-4 border-b-2 border-blue-300 pb-2">MySQL with Node.js</h4>
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+                            <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-lg border border-blue-200 hover:bg-blue-100 transition">mysql2 package</span>
+                            <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-lg border border-blue-200 hover:bg-blue-100 transition">Connection Pool</span>
+                            <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-lg border border-blue-200 hover:bg-blue-100 transition">Query execution</span>
+                            <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-lg border border-blue-200 hover:bg-blue-100 transition">Prepared statements</span>
+                            <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-lg border border-blue-200 hover:bg-blue-100 transition">Error handling</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- React Section -->
+        <section class="mb-16 fade-in">
+            <h2 class="text-4xl font-bold text-gray-800 mb-8 border-l-8 border-cyan-500 pl-4">⭐ React.js Framework</h2>
+
+            <div class="bg-white rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-300 overflow-hidden">
+                <div class="bg-gradient-to-r from-cyan-500 via-blue-500 to-indigo-600 px-8 py-6">
+                    <h3 class="text-3xl font-bold text-white">
+                        React.js - Modern Frontend Library
+                    </h3>
+                </div>
+                <div class="p-8 grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <!-- Components -->
+                    <div class="p-6 bg-gradient-to-br from-cyan-50 to-blue-50 rounded-xl border-2 border-cyan-200 hover:shadow-lg transition">
+                        <h4 class="text-xl font-bold text-cyan-700 mb-3">⭐ 1. Components</h4>
+                        <ul class="space-y-2 text-gray-700">
+                            <li>• Functional Components</li>
+                            <li>• Component Reusability</li>
+                        </ul>
+                    </div>
+
+                    <!-- JSX -->
+                    <div class="p-6 bg-gradient-to-br from-cyan-50 to-blue-50 rounded-xl border-2 border-cyan-200 hover:shadow-lg transition">
+                        <h4 class="text-xl font-bold text-cyan-700 mb-3">⭐ 2. JSX</h4>
+                        <ul class="space-y-2 text-gray-700">
+                            <li>• JSX syntax</li>
+                            <li>• Expressions inside JSX</li>
+                        </ul>
+                    </div>
+
+                    <!-- Props -->
+                    <div class="p-6 bg-gradient-to-br from-blue-50 to-indigo-50 rounded-xl border-2 border-blue-200 hover:shadow-lg transition">
+                        <h4 class="text-xl font-bold text-blue-700 mb-3">⭐ 3. Props</h4>
+                        <ul class="space-y-2 text-gray-700">
+                            <li>• Props passing</li>
+                            <li>• Props drilling</li>
+                        </ul>
+                    </div>
+
+                    <!-- State -->
+                    <div class="p-6 bg-gradient-to-br from-blue-50 to-indigo-50 rounded-xl border-2 border-blue-200 hover:shadow-lg transition">
+                        <h4 class="text-xl font-bold text-blue-700 mb-3">⭐ 4. State</h4>
+                        <ul class="space-y-2 text-gray-700">
+                            <li>• useState()</li>
+                            <li>• State update rules</li>
+                        </ul>
+                    </div>
+
+                    <!-- Hooks -->
+                    <div class="p-6 bg-gradient-to-br from-indigo-50 to-purple-50 rounded-xl border-2 border-indigo-200 hover:shadow-lg transition col-span-1 md:col-span-2">
+                        <h4 class="text-xl font-bold text-indigo-700 mb-3">⭐ 5. Hooks (Super Important)</h4>
+                        <div class="grid grid-cols-2 md:grid-cols-3 gap-3">
+                            <span class="px-3 py-2 bg-indigo-100 text-indigo-800 rounded-lg text-sm">useState</span>
+                            <span class="px-3 py-2 bg-indigo-100 text-indigo-800 rounded-lg text-sm">useEffect</span>
+                            <span class="px-3 py-2 bg-indigo-100 text-indigo-800 rounded-lg text-sm">useRef</span>
+                            <span class="px-3 py-2 bg-indigo-100 text-indigo-800 rounded-lg text-sm">useContext</span>
+                            <span class="px-3 py-2 bg-indigo-100 text-indigo-800 rounded-lg text-sm">useReducer</span>
+                            <span class="px-3 py-2 bg-indigo-100 text-indigo-800 rounded-lg text-sm">Custom Hooks</span>
+                        </div>
+                    </div>
+
+                    <!-- useEffect -->
+                    <div class="p-6 bg-gradient-to-br from-purple-50 to-pink-50 rounded-xl border-2 border-purple-200 hover:shadow-lg transition">
+                        <h4 class="text-xl font-bold text-purple-700 mb-3">⭐ 6. useEffect Deep</h4>
+                        <ul class="space-y-2 text-gray-700">
+                            <li>• dependency array</li>
+                            <li>• cleanup function</li>
+                            <li>• API call inside useEffect</li>
+                        </ul>
+                    </div>
+
+                    <!-- Conditional Rendering -->
+                    <div class="p-6 bg-gradient-to-br from-purple-50 to-pink-50 rounded-xl border-2 border-purple-200 hover:shadow-lg transition">
+                        <h4 class="text-xl font-bold text-purple-700 mb-3">⭐ 7. Conditional Rendering</h4>
+                        <ul class="space-y-2 text-gray-700">
+                            <li>• if/else rendering</li>
+                            <li>• ternary operator</li>
+                            <li>• && rendering</li>
+                        </ul>
+                    </div>
+
+                    <!-- List Rendering -->
+                    <div class="p-6 bg-gradient-to-br from-pink-50 to-rose-50 rounded-xl border-2 border-pink-200 hover:shadow-lg transition">
+                        <h4 class="text-xl font-bold text-pink-700 mb-3">⭐ 8. List Rendering</h4>
+                        <ul class="space-y-2 text-gray-700">
+                            <li>• map()</li>
+                            <li>• keys importance</li>
+                        </ul>
+                    </div>
+
+                    <!-- Forms -->
+                    <div class="p-6 bg-gradient-to-br from-pink-50 to-rose-50 rounded-xl border-2 border-pink-200 hover:shadow-lg transition">
+                        <h4 class="text-xl font-bold text-pink-700 mb-3">⭐ 9. Forms Handling</h4>
+                        <ul class="space-y-2 text-gray-700">
+                            <li>• Controlled Components</li>
+                            <li>• onChange handling</li>
+                            <li>• form submit</li>
+                        </ul>
+                    </div>
+
+                    <!-- Router -->
+                    <div class="p-6 bg-gradient-to-br from-rose-50 to-red-50 rounded-xl border-2 border-rose-200 hover:shadow-lg transition col-span-1 md:col-span-2">
+                        <h4 class="text-xl font-bold text-rose-700 mb-3">⭐ 10. React Router DOM</h4>
+                        <div class="grid grid-cols-2 md:grid-cols-3 gap-3">
+                            <span class="px-3 py-2 bg-rose-100 text-rose-800 rounded-lg text-sm">BrowserRouter</span>
+                            <span class="px-3 py-2 bg-rose-100 text-rose-800 rounded-lg text-sm">Routes / Route</span>
+                            <span class="px-3 py-2 bg-rose-100 text-rose-800 rounded-lg text-sm">Link / NavLink</span>
+                            <span class="px-3 py-2 bg-rose-100 text-rose-800 rounded-lg text-sm">useNavigate</span>
+                            <span class="px-3 py-2 bg-rose-100 text-rose-800 rounded-lg text-sm">useParams</span>
+                            <span class="px-3 py-2 bg-rose-100 text-rose-800 rounded-lg text-sm">Protected Routes</span>
+                        </div>
+                    </div>
+
+                    <!-- API Integration -->
+                    <div class="p-6 bg-gradient-to-br from-amber-50 to-yellow-50 rounded-xl border-2 border-amber-200 hover:shadow-lg transition">
+                        <h4 class="text-xl font-bold text-amber-700 mb-3">⭐ 11. API Integration</h4>
+                        <ul class="space-y-2 text-gray-700">
+                            <li>• fetch / axios</li>
+                            <li>• async await</li>
+                            <li>• error handling</li>
+                            <li>• loading state</li>
+                        </ul>
+                    </div>
+
+                    <!-- State Management -->
+                    <div class="p-6 bg-gradient-to-br from-amber-50 to-yellow-50 rounded-xl border-2 border-amber-200 hover:shadow-lg transition">
+                        <h4 class="text-xl font-bold text-amber-700 mb-3">⭐ 12. State Management</h4>
+                        <ul class="space-y-2 text-gray-700">
+                            <li>• Context API</li>
+                            <li>• Redux basics / Redux Toolkit</li>
+                        </ul>
+                    </div>
+
+                    <!-- Performance -->
+                    <div class="p-6 bg-gradient-to-br from-lime-50 to-green-50 rounded-xl border-2 border-lime-200 hover:shadow-lg transition col-span-1 md:col-span-2">
+                        <h4 class="text-xl font-bold text-lime-700 mb-3">⭐ 15. Performance Optimization</h4>
+                        <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
+                            <span class="px-3 py-2 bg-lime-100 text-lime-800 rounded-lg text-sm">React.memo</span>
+                            <span class="px-3 py-2 bg-lime-100 text-lime-800 rounded-lg text-sm">useMemo</span>
+                            <span class="px-3 py-2 bg-lime-100 text-lime-800 rounded-lg text-sm">useCallback</span>
+                            <span class="px-3 py-2 bg-lime-100 text-lime-800 rounded-lg text-sm">Lazy loading</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Additional Topics -->
+        <section class="mb-16 fade-in">
+            <h2 class="text-4xl font-bold text-gray-800 mb-8 border-l-8 border-indigo-500 pl-4">Additional Important Topics</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Browser & Network -->
+                <div class="bg-gradient-to-br from-blue-100 to-cyan-100 p-6 rounded-xl shadow-lg hover:shadow-xl transition border-2 border-blue-300">
+                    <h3 class="text-2xl font-bold text-blue-800 mb-4">🌐 Browser & Network</h3>
+                    <ul class="space-y-2 text-gray-700">
+                        <li>• HTTP Request & Response</li>
+                        <li>• HTTP Methods (GET, POST, PUT, DELETE)</li>
+                        <li>• Status Codes (200, 201, 400, 404, 500)</li>
+                        <li>• JSON (parse, stringify)</li>
+                        <li>• REST API principles</li>
+                        <li>• API endpoints design</li>
+                    </ul>
+                </div>
+
+                <!-- Git & GitHub -->
+                <div class="bg-gradient-to-br from-purple-100 to-pink-100 p-6 rounded-xl shadow-lg hover:shadow-xl transition border-2 border-purple-300">
+                    <h3 class="text-2xl font-bold text-purple-800 mb-4">🔧 Git & GitHub</h3>
+                    <ul class="space-y-2 text-gray-700">
+                        <li>• git init, status, add</li>
+                        <li>• git commit -m "message"</li>
+                        <li>• git branch, checkout</li>
+                        <li>• git merge</li>
+                        <li>• git clone</li>
+                        <li>• GitHub push & pull</li>
+                        <li>• Pull requests</li>
+                        <li>• .gitignore</li>
+                    </ul>
+                </div>
+
+                <!-- Authentication -->
+                <div class="bg-gradient-to-br from-red-100 to-orange-100 p-6 rounded-xl shadow-lg hover:shadow-xl transition border-2 border-red-300">
+                    <h3 class="text-2xl font-bold text-red-800 mb-4">🔐 Authentication & Security</h3>
+                    <ul class="space-y-2 text-gray-700">
+                        <li>• Authentication vs Authorization</li>
+                        <li>• Password hashing (bcrypt)</li>
+                        <li>• JWT (token based auth)</li>
+                        <li>• Protected routes</li>
+                        <li>• Role-based access control</li>
+                        <li>• Session vs Token</li>
+                        <li>• OAuth basics</li>
+                    </ul>
+                </div>
+
+                <!-- Deployment -->
+                <div class="bg-gradient-to-br from-green-100 to-emerald-100 p-6 rounded-xl shadow-lg hover:shadow-xl transition border-2 border-green-300">
+                    <h3 class="text-2xl font-bold text-green-800 mb-4">🚀 Deployment</h3>
+                    <ul class="space-y-2 text-gray-700">
+                        <li>• dotenv & config</li>
+                        <li>• Environment variables</li>
+                        <li>• CORS setup</li>
+                        <li>• Netlify / Vercel (Frontend)</li>
+                        <li>• Render / Railway (Backend)</li>
+                        <li>• MongoDB Atlas</li>
+                        <li>• PM2 process manager</li>
+                    </ul>
+                </div>
+
+                <!-- TypeScript -->
+                <div class="bg-gradient-to-br from-indigo-100 to-blue-100 p-6 rounded-xl shadow-lg hover:shadow-xl transition border-2 border-indigo-300">
+                    <h3 class="text-2xl font-bold text-indigo-800 mb-4">📘 TypeScript (Bonus)</h3>
+                    <ul class="space-y-2 text-gray-700">
+                        <li>• Basic types</li>
+                        <li>• Interfaces</li>
+                        <li>• Type annotations</li>
+                        <li>• Generics</li>
+                        <li>• TypeScript with React</li>
+                        <li>• TypeScript with Node</li>
+                    </ul>
+                </div>
+
+                <!-- Testing -->
+                <div class="bg-gradient-to-br from-teal-100 to-cyan-100 p-6 rounded-xl shadow-lg hover:shadow-xl transition border-2 border-teal-300">
+                    <h3 class="text-2xl font-bold text-teal-800 mb-4">🧪 Testing (Bonus)</h3>
+                    <ul class="space-y-2 text-gray-700">
+                        <li>• Jest basics</li>
+                        <li>• Unit testing</li>
+                        <li>• React Testing Library</li>
+                        <li>• Integration testing</li>
+                        <li>• API testing (Postman)</li>
+                    </ul>
+                </div>
+
+                <!-- Tools & Best Practices -->
+                <div class="bg-gradient-to-br from-violet-100 to-purple-100 p-6 rounded-xl shadow-lg hover:shadow-xl transition border-2 border-violet-300 col-span-1 md:col-span-2 lg:col-span-3">
+                    <h3 class="text-2xl font-bold text-violet-800 mb-4">🛠️ Development Tools & Best Practices</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                        <div>
+                            <h4 class="font-semibold text-violet-900 mb-2">Code Quality</h4>
+                            <ul class="space-y-1 text-gray-700 text-sm">
+                                <li>• ESLint</li>
+                                <li>• Prettier</li>
+                                <li>• Code formatting</li>
+                                <li>• Clean code principles</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-violet-900 mb-2">Package Managers</h4>
+                            <ul class="space-y-1 text-gray-700 text-sm">
+                                <li>• npm</li>
+                                <li>• yarn</li>
+                                <li>• package.json scripts</li>
+                                <li>• node_modules</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-violet-900 mb-2">Development Tools</h4>
+                            <ul class="space-y-1 text-gray-700 text-sm">
+                                <li>• VS Code</li>
+                                <li>• Chrome DevTools</li>
+                                <li>• Postman / Thunder Client</li>
+                                <li>• MongoDB Compass</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projects -->
+                <div class="bg-gradient-to-br from-yellow-100 to-amber-100 p-6 rounded-xl shadow-lg hover:shadow-xl transition border-2 border-yellow-300 col-span-1 md:col-span-2 lg:col-span-3">
+                    <h3 class="text-2xl font-bold text-yellow-800 mb-4">💡 Projects (VERY IMPORTANT) 🔥</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                        <div>
+                            <h4 class="font-semibold text-yellow-900 mb-2">Beginner Level</h4>
+                            <ul class="space-y-1 text-gray-700 text-sm">
+                                <li>• Calculator</li>
+                                <li>• Form validation project</li>
+                                <li>• Todo app (CRUD)</li>
+                                <li>• Weather app (API)</li>
+                                <li>• Portfolio website</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-yellow-900 mb-2">Intermediate Level</h4>
+                            <ul class="space-y-1 text-gray-700 text-sm">
+                                <li>• User login/signup system</li>
+                                <li>• Blog app (CRUD + Auth)</li>
+                                <li>• E-commerce product catalog</li>
+                                <li>• Social media clone</li>
+                                <li>• Chat application</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-yellow-900 mb-2">Advanced Level</h4>
+                            <ul class="space-y-1 text-gray-700 text-sm">
+                                <li>• Full MERN E-commerce</li>
+                                <li>• Real-time Chat App</li>
+                                <li>• Task Management (Trello clone)</li>
+                                <li>• Video streaming platform</li>
+                                <li>• Complete Social Network</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interview Preparation Section -->
+        <section class="mb-16 fade-in">
+            <h2 class="text-4xl font-bold text-gray-800 mb-8 border-l-8 border-rose-500 pl-4">🎯 Interview Preparation</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Frontend Interview -->
+                <div class="bg-white rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-300 overflow-hidden">
+                    <div class="bg-gradient-to-r from-pink-500 to-rose-500 px-6 py-4">
+                        <h3 class="text-2xl font-bold text-white">Frontend Interview Topics</h3>
+                    </div>
+                    <div class="p-6">
+                        <ul class="space-y-3 text-gray-700">
+                            <li class="flex items-start">
+                                <span class="text-pink-500 font-bold mr-2">•</span>
+                                <span>JavaScript closures & scope</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-pink-500 font-bold mr-2">•</span>
+                                <span>Event loop & asynchronous JS</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-pink-500 font-bold mr-2">•</span>
+                                <span>React component lifecycle</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-pink-500 font-bold mr-2">•</span>
+                                <span>Virtual DOM & reconciliation</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-pink-500 font-bold mr-2">•</span>
+                                <span>CSS Box model & Flexbox</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-pink-500 font-bold mr-2">•</span>
+                                <span>Browser rendering process</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-pink-500 font-bold mr-2">•</span>
+                                <span>Performance optimization</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Backend Interview -->
+                <div class="bg-white rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-300 overflow-hidden">
+                    <div class="bg-gradient-to-r from-emerald-500 to-green-600 px-6 py-4">
+                        <h3 class="text-2xl font-bold text-white">Backend Interview Topics</h3>
+                    </div>
+                    <div class="p-6">
+                        <ul class="space-y-3 text-gray-700">
+                            <li class="flex items-start">
+                                <span class="text-emerald-500 font-bold mr-2">•</span>
+                                <span>RESTful API design principles</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-emerald-500 font-bold mr-2">•</span>
+                                <span>Database indexing & optimization</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-emerald-500 font-bold mr-2">•</span>
+                                <span>SQL vs NoSQL differences</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-emerald-500 font-bold mr-2">•</span>
+                                <span>SQL Joins & Relationships</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-emerald-500 font-bold mr-2">•</span>
+                                <span>Authentication & JWT</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-emerald-500 font-bold mr-2">•</span>
+                                <span>Middleware & error handling</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-emerald-500 font-bold mr-2">•</span>
+                                <span>Database normalization</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-emerald-500 font-bold mr-2">•</span>
+                                <span>API security best practices</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-emerald-500 font-bold mr-2">•</span>
+                                <span>Scalability concepts</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Common DSA Topics -->
+                <div class="bg-white rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-300 overflow-hidden md:col-span-2">
+                    <div class="bg-gradient-to-r from-violet-500 to-purple-600 px-6 py-4">
+                        <h3 class="text-2xl font-bold text-white">💻 Common Coding Questions (DSA Basics)</h3>
+                    </div>
+                    <div class="p-6">
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                            <div>
+                                <h4 class="font-semibold text-purple-900 mb-3">Arrays & Strings</h4>
+                                <ul class="space-y-2 text-gray-700 text-sm">
+                                    <li>• Reverse array/string</li>
+                                    <li>• Find duplicates</li>
+                                    <li>• Two sum problem</li>
+                                    <li>• Array rotation</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-purple-900 mb-3">Objects & Logic</h4>
+                                <ul class="space-y-2 text-gray-700 text-sm">
+                                    <li>• Fibonacci series</li>
+                                    <li>• Palindrome check</li>
+                                    <li>• Prime number</li>
+                                    <li>• Object manipulation</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-purple-900 mb-3">Common Patterns</h4>
+                                <ul class="space-y-2 text-gray-700 text-sm">
+                                    <li>• Sorting basics</li>
+                                    <li>• Search algorithms</li>
+                                    <li>• Map/Filter/Reduce</li>
+                                    <li>• Recursion basics</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Learning Path Timeline -->
+        <section class="mb-16 fade-in">
+            <h2 class="text-4xl font-bold text-gray-800 mb-8 border-l-8 border-cyan-500 pl-4">📅 Recommended Learning Timeline</h2>
+            
+            <div class="bg-white rounded-2xl shadow-xl p-8">
+                <div class="space-y-6">
+                    <!-- Month 1-2 -->
+                    <div class="border-l-4 border-orange-500 pl-6 py-4 bg-orange-50 rounded-r-xl">
+                        <h3 class="text-2xl font-bold text-orange-800 mb-2">Month 1-2: Frontend Fundamentals</h3>
+                        <p class="text-gray-700">HTML, CSS, JavaScript basics, DOM manipulation, Git basics</p>
+                    </div>
+
+                    <!-- Month 3-4 -->
+                    <div class="border-l-4 border-blue-500 pl-6 py-4 bg-blue-50 rounded-r-xl">
+                        <h3 class="text-2xl font-bold text-blue-800 mb-2">Month 3-4: Advanced JavaScript & React</h3>
+                        <p class="text-gray-700">ES6+, Async JS, React basics, Hooks, State management, Router</p>
+                    </div>
+
+                    <!-- Month 5-6 -->
+                    <div class="border-l-4 border-green-500 pl-6 py-4 bg-green-50 rounded-r-xl">
+                        <h3 class="text-2xl font-bold text-green-800 mb-2">Month 5-6: Backend Development</h3>
+                        <p class="text-gray-700">Node.js, Express.js, MongoDB, Mongoose, REST APIs, Authentication</p>
+                    </div>
+
+                    <!-- Month 7-8 -->
+                    <div class="border-l-4 border-purple-500 pl-6 py-4 bg-purple-50 rounded-r-xl">
+                        <h3 class="text-2xl font-bold text-purple-800 mb-2">Month 7-8: Full Stack Integration & Projects</h3>
+                        <p class="text-gray-700">Build complete MERN apps, Deployment, Portfolio projects</p>
+                    </div>
+
+                    <!-- Month 9+ -->
+                    <div class="border-l-4 border-pink-500 pl-6 py-4 bg-pink-50 rounded-r-xl">
+                        <h3 class="text-2xl font-bold text-pink-800 mb-2">Month 9+: Polish & Job Ready</h3>
+                        <p class="text-gray-700">Interview prep, DSA basics, Advanced projects, TypeScript (optional)</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gradient-to-r from-gray-800 to-gray-900 text-white py-8 mt-16">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <p class="text-lg">🎯 Focus on building projects while learning each topic!</p>
+            <p class="text-gray-400 mt-2">Practice makes perfect 💪</p>
+        </div>
+    </footer>
+
+</body>
+</html>
